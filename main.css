@@ -1,0 +1,71 @@
+.header__link:hover{
+    color:#002529 ;
+}
+.header__link{
+    transition: ease-in-out 0.5s;
+}
+body{
+    font-family: "Livvic";
+
+}
+.header{
+    display: none;
+}
+
+@media (max-width:1066px){
+    .header__table{
+        display: inline-table;
+        text-align: center;
+    
+    }
+}
+@media (max-width:966px){
+    .header__link{
+        display: none;
+    }
+     
+    .header__btn{
+        display: none;
+    }
+    .header{
+        display: block;
+    }
+
+    .hero{
+        flex-wrap: wrap;
+    }
+
+      .footer{
+        flex-wrap: wrap;
+        align-items: center; 
+        justify-content: center;
+     }
+}
+
+@media (max-width:640px) {
+        .hero__wrapper{
+        padding-top: 83px;
+        padding-bottom: 83px;
+        padding-left: 24px;
+        padding-right: 24px;
+
+     }
+
+     .hero__title{
+        padding: 24px;
+                flex-wrap: wrap;
+    font-weight: 700;
+font-size: 32px;
+line-height: 32px;
+letter-spacing: 0px;
+text-align: center;
+     }
+     .hero__img{
+        flex-wrap: wrap;
+     }
+     .footer{
+        gap: 200px;
+                padding-top: 30px;
+        padding-bottom: 30px;
+} 
+}
